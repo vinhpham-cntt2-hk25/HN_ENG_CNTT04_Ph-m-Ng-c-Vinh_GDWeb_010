@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rang Xinh Dental - Nha khoa gia dình.</title>
+  <link rel="stylesheet">
+  <!-- HOAN_THIEN (Mục 4.1, 4.4): viewport, title, liên kết css/style.css -->
+</head>
+
+<body>
+  <div class="header"> <!-- doi thanh header -->
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Răng Xinh Dental</a>
+      <div class="nav"> <!-- doi thanh nav -->
+        <ul>
+          <li><a href="index.html#bac-si">Bác sĩ</a></li>
+          <li><a href="index.html#bang-gia">Bảng giá</a></li>
+          <li><a href="dat-kham.html">Đặt khám</a></li>
+        </ul>
+      </div>
+      <a class="btn btn-cta" href="dat-kham.html">Đặt lịch khám</a>
+    </div>
+  </div>
+
+  <main class="container"> <!-- doi thanh main -->
+    <div class="hero">
+      <div class="hero-text">
+        <h2>Nụ cười khỏe cho cả nhà</h2>
+        <p>Khám, cạo vôi, trám răng, niềng răng. Làm việc cả thứ Bảy và Chủ nhật.</p>
+        <a class="btn" href="#bac-si">Đặt lịch</a>
+      </div>
+      <img class="hero-img" src="images/hero.jpg" alt="Ảnh giới thiệu Răng Xinh Dental" width="640" height="420">
+    </div>
+
+    <section id="bac-si">
+      <h1 class="section-title">Đội ngũ bác sĩ</h1>
+      <div class="card-list">
+        <article class="card">
+          <div class="card-img">
+            <img src="images/bac-si-1.jpg" width="600" height="400">
+            <p><a href="https://www.facebook.com/rangxinh.demo" target="_blank" rel="noopener"></a></p>
+            <span class="badge">Chuyên gia</span>
+          </div>
+          <h3>BS. Trần Minh An</h3>
+          <p>Niềng răng, chỉnh nha.</p>
+          <div class="card-meta">
+            <span>12 năm</span>
+            <span>Chỉnh nha</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="images/bac-si-2.jpg" width="600" height="400">
+          </div>
+          <h3>BS. Lê Thu Hà</h3>
+          <p>Nha khoa trẻ em.</p>
+          <div class="card-meta">
+            <span>8 năm</span>
+            <span>Nhi khoa</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img">
+            <img src="images/bac-si-3.jpg" width="600" height="400">
+            <span class="badge">Chuyên gia</span>
+          </div>
+          <h3>BS. Phạm Quốc Bảo</h3>
+          <p>Cấy ghép, phục hình.</p>
+          <div class="card-meta">
+            <span>15 năm</span>
+            <span>Implant</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="bang-gia">
+      <h2 class="section-title">Bảng giá</h2>
+      <section>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Dịch vụ</th>
+              <th scope="col">Trường hợp</th>
+              <th scope="col">Giá(đồng)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cạo vội trắng</td>
+              <td>Mọi trường hợp</td>
+              <td>150.000đ</td>
+            </tr>
+            <tr>
+              <th rowspan="2"></th>
+              <td>Răng vĩnh viễn</td>
+              <td>350.000d</td>
+            </tr>
+            <tr>
+              <td>Tẩy trắng</td>
+              <td>Tại phòng khám</td>
+              <td>2.500.000đ</td>
+            </tr>
+            <th rowspan="2"></th>
+          </tbody>
+          <tfoot>
+            <th rowspan="5">Khám và tư vấn miễn phí</th>
+          </tfoot>
+        </table>
+      </section>
+      <!-- HOAN_THIEN (Mục 4.1, 4.2): tiêu đề "Bảng giá" và bảng -->
+    </section>
+  </main>
+
+  <div class="footer"> <!-- doi thanh footer -->
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>Răng Xinh Dental</h3>
+        <p>Răng Xinh Dental – 60 Xã Đàn, Hà Nội</p>
+      </div>
+      <div class="footer-col">
+        <h3>Liên hệ</h3>
+        <p><a href="https://www.facebook.com/rangxinh.demo">Facebook Răng Xinh Dental</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Bản tin</h3>
+        <!-- HOAN_THIEN (Mục 4.3): bổ sung method, action, for, name -->
+        <form class="newsletter">
+          <label for="">Nhận ưu đãi qua email</label>
+          <input type="email" id="email-tin" placeholder="email@vidu.com">
+          <button type="submit">Đăng ký</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
