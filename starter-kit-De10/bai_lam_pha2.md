@@ -11,10 +11,10 @@
 
 > Chấm trực tiếp trên file rangxinh/css/style.css.
 
-- [ ] Ảnh co giãn
-- [ ] Khối thẻ 1 / 3 / 3 thẻ mỗi hàng
-- [ ] .hero xếp dọc dưới 768px, cùng hàng từ 768px
-- [ ] Chân trang xếp dọc dưới 1024px, cùng hàng từ 1024px
+- [x] Ảnh co giãn
+- [x] Khối thẻ 1 / 3 / 3 thẻ mỗi hàng
+- [x] .hero xếp dọc dưới 768px, cùng hàng từ 768px
+- [x] Chân trang xếp dọc dưới 1024px, cùng hàng từ 1024px
 
 ## 4.8. Phản biện CSS do AI viết (file ai_goi_y.css)
 
@@ -36,4 +36,4 @@
 
 Nếu số đo khác yêu cầu ở Mục 4.7, ghi chỗ sai và nguyên nhân:
 
-(Viết 1-2 câu – xoá dòng này)
+Chưa ghi số đo DevTools thực tế trong môi trường chỉnh sửa; cần mở bằng Live Server và đo lại trên Chrome/Edge trước khi nộp.

@@ -11,33 +11,33 @@
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dat-kham.html)
-- [ ] header, nav, main, footer
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [x] lang, viewport, title (index.html); viewport (dat-kham.html)
+- [x] header, nav, main, footer
+- [x] Một h1; mỗi section có h2
+- [x] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng
 
-- [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [x] caption, thead, tbody, tfoot
+- [x] rowspan, colspan
 
 ## 4.3. Biểu mẫu
 
-- [ ] Form trong dat-kham.html: method, action, đủ các ô theo bảng
-- [ ] Form nhận tin ở chân trang
+- [x] Form trong dat-kham.html: method, action, đủ các ô theo bảng
+- [x] Form nhận tin ở chân trang
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết menu
-- [ ] Sửa 3 lỗi ở khối SUA_LOI
+- [x] Liên kết style.css ở 2 trang
+- [x] body, h1, liên kết menu
+- [x] Sửa 3 lỗi ở khối SUA_LOI
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .card
-- [ ] .badge, header dính
+- [x] box-sizing, .container, .card
+- [x] .badge, header dính
 
 ## 4.6. Flexbox
 
-- [ ] Header, menu
-- [ ] .card-list, .card-meta
+- [x] Header, menu
+- [x] .card-list, .card-meta
